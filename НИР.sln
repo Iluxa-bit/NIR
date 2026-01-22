@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "НИР", "НИР\НИР.pyproj", "{6E9FEEF5-00A2-4314-A0BD-54CA5168DCE0}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Test", "Test\Test.pyproj", "{E1CF618A-28EE-4862-9B40-4DB1980DE05D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6E9FEEF5-00A2-4314-A0BD-54CA5168DCE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E9FEEF5-00A2-4314-A0BD-54CA5168DCE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1CF618A-28EE-4862-9B40-4DB1980DE05D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1CF618A-28EE-4862-9B40-4DB1980DE05D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {22C8B278-FF9E-47CB-8BA9-E1B70B11544C}
+	EndGlobalSection
+EndGlobal
